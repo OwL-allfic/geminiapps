@@ -1,0 +1,5 @@
+{
+  "name": "Neon Tetris AI",
+  "description": "A sleek, neon-styled Tetris game featuring an AI Coach powered by Gemini that provides real-time strategy tips and snarky commentary on your gameplay.",
+  "requestFramePermissions": []
+}
